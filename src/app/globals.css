@@ -1,26 +1,38 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* If you are using Tailwind v4 */
+  --font-oswald: var(--font-oswald);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html, body {
+  font-family: var(--font-oswald), sans-serif;
+  cursor: none; 
+  background-color: white;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+body{
+  overflow-x: hidden;
+  background-color: #00800013;
+}
+
+/* Ensure that when you hover over buttons, the arrow doesn't reappear */
+a, button, [role="button"], .cursor-pointer {
+  cursor: none !important;
+}
+
+.animate-spin-slow{
+  animation: spin linear 15s infinite;
+}
+
+@keyframes spin {
+  from{
+    transform: rotate(0deg);
+  } to{
+    transform: rotate(360deg)
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+/* .clip{
+  clip-path: circle(0.4% at 50% 50%);
+} */
