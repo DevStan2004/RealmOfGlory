@@ -29,7 +29,7 @@ const page = () => {
                     <p className='text-lg text-center'>stanleyatabiishabor@gmail.com</p>
                 </div>
             </div>
-            <div className="bg-black md:w-1/2 w-full md:h-full h-[25rem] right-0 bottom-0 absolute"></div>
+            <div className="bg-[#064e3b] md:w-1/2 w-full md:h-full h-[25rem] right-0 bottom-0 absolute"></div>
             <form action="" className='flex flex-col items-center w-full p-5 gap-5 relative'>
                 <h1 className='md:text-7xl text-3xl font-bold text-white'>Contact Us</h1>
                 <input type="text" placeholder='Enter your Name' className='p-3 bg-white w-full' />

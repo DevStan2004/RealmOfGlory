@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "./components/Navbar";
 import Cursor from "./components/Cursor";
 import { Provider } from "jotai";
+import Footer from "./components/Footer";
 
 const oswald = Oswald({
   variable: "--font-oswald",
@@ -23,6 +24,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         <Cursor />
         {children}
+        <Footer />
       </Provider>
       </body>
     </html>

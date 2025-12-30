@@ -6,7 +6,7 @@ import logo from '@/images/logo.jpeg'
 import { motion } from 'framer-motion'
 const ChurchActivities = () => {
   return (
-    <>
+    <div className='mb-20'>
         <GlobalContainer className="hidden md:grid md:grid-cols-3 gap-5 activities overflow-hidden">
             <motion.div
                 initial={{
@@ -94,7 +94,7 @@ const ChurchActivities = () => {
                 <Image src={logo} width={1000} height={1000} alt='logo' className='w-40 h-40 rounded-full absolute -bottom-5 -right-5 animate-spin-slow' />
             </div>
         </GlobalContainer>
-    </>
+    </div>
   )
 }
 
