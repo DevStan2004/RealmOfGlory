@@ -19,7 +19,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${oswald.variable}`}>
       <body
-        className={`antialiased`}
+        className={`antialiased overflow-x-hidden`}
       ><Provider>
         <Navbar />
         <Cursor />

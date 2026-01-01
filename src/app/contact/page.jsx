@@ -4,7 +4,7 @@ import { Mail, Map, MapPin, Phone } from 'lucide-react'
 
 const page = () => {
   return (
-    <GlobalContainer className="py-30">
+    <GlobalContainer className="py-30 overflow-x-hidden">
         <div className="grid w-full md:grid-cols-2 relative gap-3 justify-items-center">
             <div className="grid md:grid-cols-2 gap-4">
                 <div className="w-full h-60 bg-white shadow-lg flex flex-col gap-5 items-center p-5">

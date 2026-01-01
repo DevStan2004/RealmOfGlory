@@ -13,8 +13,8 @@ const page = () => {
     setSaveSearchedAudios(filteredAudios);
   }, [value])
   return (
-    <GlobalContainer className='py-30 w-full'>
-      <div className="ms-auto border mb-10 outline-none rounded-xl w-150 flex items-center border-[#064e3b]">
+    <GlobalContainer className='py-30 w-full overflow-x-hidden'>
+      <div className="md:ms-auto border mb-10 w-full outline-none rounded-xl w-150 flex items-center border-[#064e3b]">
         <input onChange={(e) => setValue(e.target.value)} type="search" className='p-2 w-full outline-none' placeholder='search messages...' />
         <button className='bg-[#064e3b] text-white p-2 rounded-lg'>Search</button>
       </div>

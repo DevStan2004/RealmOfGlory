@@ -16,6 +16,10 @@ body{
   background-color: #00800013;
 }
 
+::-webkit-scrollbar {
+  display: none;
+}
+
 /* Ensure that when you hover over buttons, the arrow doesn't reappear */
 a, button, [role="button"], .cursor-pointer {
   cursor: none !important;

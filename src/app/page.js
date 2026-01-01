@@ -41,7 +41,7 @@ export default function Home() {
     };
   }, []);
   return (
-    <div ref={lenisRef}>
+    <div ref={lenisRef} className="overflow-x-hidden">
       <Hero />
       <HomeAboutSection />
       <GlobalFamily />
