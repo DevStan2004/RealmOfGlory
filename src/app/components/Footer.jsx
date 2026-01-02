@@ -22,7 +22,7 @@ const Footer = () => {
             <div className="flex flex-col gap-3">
                 <h1 className='font-bold text-2xl'>Contact Us</h1>
                 <p>Realm of Glory Church</p>
-                <p>1234 Faith Avenue, Cityville, ST 56789</p>
+                <p>No. 3b Umuriya, Off Old Bank Road, Igoli Ogoja</p>
                 <p>Email: info@realmofglory.org</p>
             </div>
         </div>
